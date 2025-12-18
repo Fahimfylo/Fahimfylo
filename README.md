@@ -10,7 +10,7 @@
 - 🌱 I’m currently learning **Backend**
 - 💬 Ask me about **React, Javascript**
 - 📫 How to reach me **ghostpy91@gmail.com**
-- 🧑‍💻 My portfolio **https://fahimrahman-portfolio.vercel.app**
+- 🧑‍💻 My portfolio **https://fahimrahman-portfolio.netlify.app**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
